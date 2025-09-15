@@ -1,0 +1,15 @@
+node_modules/
+package-lock.json
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm_debug.log*
+
+.DB_Store
+Thumbs.db
+
+.env
+.env.local
+.env.*.local
+.vscode/
